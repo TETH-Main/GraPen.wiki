@@ -2,6 +2,6 @@
 
 このプロジェクトはオープンソースです。
 
-- GitHub リポジトリ: [https://github.com/TETH-Main/GraPen/]
+- GitHub リポジトリ: https://github.com/TETH-Main/GraPen/
 - 使用技術: JavaScript / その他
 - 貢献: Issue や Pull Request を歓迎します！
