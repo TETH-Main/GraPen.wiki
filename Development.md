@@ -8,9 +8,10 @@
 
 ## 📦 セットアップ方法
 
-`git clone https://github.com/TETH-Main/GraPen.git cd GraPen npm install npm run dev`
+```
+git clone https://github.com/TETH-Main/GraPen.git cd GraPen npm install npm run dev
+```
 
----
 
 ## 📄 ライセンス
 
