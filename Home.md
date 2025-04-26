@@ -1,8 +1,7 @@
-# 📌 Webアプリ Wiki
+# 📌 GraPen Wiki
 
 このWikiでは、本アプリの機能や使い方、そしてバージョンごとの更新履歴をまとめています。
 
 - 🆕 [更新履歴・バージョン一覧](./Changelog)
 - 📘 [使い方](./Usage)
-- ❓ [FAQ](./FAQ)
 - 🛠️ [開発者向け情報](./Development)
