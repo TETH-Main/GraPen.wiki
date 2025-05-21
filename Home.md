@@ -1,6 +1,6 @@
 # GraPen ChangeLog
 
-過去のバージョンの詳細な内容は[こちらのリンク](./Chagelog)から確認できます。
+過去のバージョンの詳細な内容は[こちらのリンク](https://github.com/TETH-Main/GraPen/wiki/Changelog)から確認できます。
 
 ## To Do
 
